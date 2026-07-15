@@ -20,7 +20,7 @@ from utils.dcrf import DenseCRF
 from utils.pyutils import format_tabs_multi_metircs, setup_logger, convert_test_seg2RGB
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--model_path", default="/ExCEL/00_exp/00_ablation/main_ablation/baseline/checkpoints/model_iter_30000.pth", type=str, help="model_path")
+parser.add_argument("--model_path", default="", type=str, help="model_path")
 parser.add_argument("--model", default="ExCEL_ViT-B/16", type=str, help="custom clip")
 parser.add_argument("--dataset_name", default="pascal_voc", type=str, help="custom clip")
 parser.add_argument("--attr_json", default="./attributes_text/descriptors_pascal_voc_gpt4.0_cluster_a_photo_of4.json", type=str, help="属性json")
